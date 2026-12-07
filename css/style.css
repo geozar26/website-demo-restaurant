@@ -2050,49 +2050,41 @@ p {
 }
 
 
-/* =========================================================
-   OFFERS SECTION
-   ========================================================= */
-
 
 /* =========================================================
-   MODERN OFFERS LAYOUT
-   ========================================================= */
-
-/* =========================================================
-   MODERN HORIZONTAL OFFERS
+   OFFERS CONTAINER
    ========================================================= */
 
 .offers-container {
     width: calc(100% - 40px);
-    max-width: 1000px;
+    max-width: var(--container-width);
     margin: 0 auto;
-    padding: 55px 0;
+    padding: 45px 0;
 
     display: grid;
-    grid-template-columns: 1fr;
-    gap: 25px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
 }
 
 
 /* =========================================================
-   ALL OFFER CARDS - SAME LAYOUT
+   OFFER CARDS - HORIZONTAL DESIGN
    ========================================================= */
 
 .offer-card {
     position: relative;
     min-width: 0;
-    min-height: 270px;
+    min-height: 230px;
 
     display: grid;
-    grid-template-columns: 0.9fr 1.1fr;
+    grid-template-columns: 0.85fr 1.15fr;
 
     background: var(--color-white);
-    border: 1px solid rgba(0, 0, 0, 0.06);
-    border-radius: 16px;
+    border-radius: 14px;
     overflow: hidden;
 
-    box-shadow: 0 5px 22px rgba(0, 0, 0, 0.06);
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
 
     transition: transform 0.3s ease,
                 box-shadow 0.3s ease;
@@ -2100,22 +2092,72 @@ p {
 
 .offer-card:hover {
     transform: translateY(-4px);
-    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.11);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.11);
 }
 
 
 /* =========================================================
-   IMAGES
+   THIRD CARD - WIDE
+   ========================================================= */
+
+.offer-card:nth-child(3) {
+    grid-column: 1 / -1;
+}
+
+
+/* =========================================================
+   BADGES
+   ========================================================= */
+
+.offer-badge {
+    position: absolute;
+    top: 13px;
+    left: 13px;
+    z-index: 2;
+
+    padding: 7px 12px;
+
+    background: var(--color-primary);
+    color: var(--color-white);
+
+    font-size: 0.76rem;
+    font-weight: 700;
+
+    border-radius: 30px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+.offer-badge.badge-accent {
+    background: var(--color-dark);
+}
+
+
+/* =========================================================
+   FOOD IMAGES
    ========================================================= */
 
 .offer-image {
     width: 100%;
     height: 100%;
-    min-height: 270px;
+    min-height: 230px;
 
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+
+    background-color: #eee;
+}
+
+.img-family {
+    background-image: url('https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=600&q=80');
+}
+
+.img-drinks {
+    background-image: url('https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=600&q=80');
+}
+
+.img-burger {
+    background-image: url('https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80');
 }
 
 
@@ -2124,12 +2166,141 @@ p {
    ========================================================= */
 
 .offer-content {
-    padding: 28px;
+    min-width: 0;
+    padding: 20px;
 
     display: flex;
     flex-direction: column;
     justify-content: center;
 }
+
+.offer-content h2 {
+    margin: 0 0 9px;
+
+    color: var(--color-dark);
+    font-size: 1.2rem;
+    font-weight: 700;
+    line-height: 1.35;
+}
+
+.offer-content p {
+    margin: 0 0 14px;
+
+    color: var(--color-text-secondary);
+    font-size: 0.88rem;
+    line-height: 1.55;
+}
+
+
+/* =========================================================
+   PRICING
+   ========================================================= */
+
+.offer-pricing {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+
+    margin-top: auto;
+    margin-bottom: 13px;
+}
+
+.old-price {
+    color: #999;
+    font-size: 0.95rem;
+    text-decoration: line-through;
+}
+
+.new-price {
+    color: var(--color-primary);
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+
+
+/* =========================================================
+   BLUE OFFER BUTTONS
+   ========================================================= */
+
+.btn-offer {
+    width: 100%;
+    padding: 10px 14px;
+
+    background: var(--color-primary);
+    color: var(--color-white);
+
+    border: none;
+    border-radius: 7px;
+
+    font-family: var(--font-stack);
+    font-size: 0.88rem;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: background-color 0.25s ease,
+                transform 0.25s ease;
+}
+
+.btn-offer:hover {
+    background: #005fcc;
+    transform: translateY(-2px);
+}
+
+.btn-offer:active {
+    transform: scale(0.98);
+}
+
+.btn-offer:empty::before {
+    content: "Παραγγελία Τώρα";
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 850px) {
+
+    .offers-container {
+        grid-template-columns: 1fr;
+        max-width: 650px;
+    }
+
+    .offer-card:nth-child(3) {
+        grid-column: auto;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 520px) {
+
+    .offers-container {
+        width: calc(100% - 32px);
+        padding: 30px 0;
+        gap: 22px;
+    }
+
+    .offer-card {
+        grid-template-columns: 1fr;
+    }
+
+    .offer-image {
+        height: 190px;
+        min-height: 190px;
+    }
+
+    .offer-content {
+        padding: 19px;
+    }
+
+}
+
 
 .offer-content h2 {
     margin: 0 0 12px;
