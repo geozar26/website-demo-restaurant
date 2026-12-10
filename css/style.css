@@ -1102,7 +1102,7 @@ p {
   background: #fff;
   border-radius: var(--radius-lg);
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
-  padding: 12px;
+  padding: 5px;
   box-sizing: border-box;
 }
 .carousel-card:hover {
