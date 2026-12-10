@@ -15,6 +15,7 @@
   --radius-xl:15px;
   --radius-pill:25px;
   --radius-circle:50%;
+  --shadow-black:0 6px 20px rgba(0, 0, 0, 0.15);
   --shadow-sm:0 4px 10px rgba(0, 0, 0, 0.2);
   --shadow-md:0 4px 15px rgba(0, 0, 0, 0.08);
   --shadow-lg:0 10px 30px rgba(0, 0, 0, 0.1);
@@ -1101,7 +1102,7 @@ p {
   max-width: calc(100vw - 60px);
   background: #fff;
   border-radius: var(--radius-lg);
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  box-shadow:var( --shadow-black);
   padding: 5px;
   box-sizing: border-box;
 }
