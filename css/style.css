@@ -3179,10 +3179,8 @@ p {
     .about-intro h2 {
         font-size: 1.8rem;
     }
-}
 
 
-@media (max-width: 768px) {
 .mega-menu-grid {
     display: grid;
    
