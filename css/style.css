@@ -2017,7 +2017,7 @@ p {
 }
 
 .offers-hero{
-  height:400px;
+  height: var(--hero-size);
 }
 
 .offers-header {
