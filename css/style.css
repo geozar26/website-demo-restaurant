@@ -32,7 +32,6 @@
   --z-navbar:1000;
   --z-overlay:2000;
   --z-modal:3000;
-  --hero-size:100px;
   --img-home:url('../images/restaurant.webp');
   --spacing-section: 140px;
   --spacing-section: 80px 10% 20px;
@@ -2016,21 +2015,9 @@ p {
     margin: 0;
 }
 
-.offers-hero{
-  height: var(--hero-size);
-}
 
 
 
-.offers-header::after {
-    content: '';
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    height: 4px;
-    background: var(--color-primary);
-}
 
 .offers-header-content h1 {
     font-size: 2.5rem;
@@ -2049,10 +2036,6 @@ p {
 
 
 
-/* =========================================================
-   OFFERS CONTAINER
-   ========================================================= */
-
 .offers-container {
     width: calc(100% - 40px);
     max-width: var(--container-width);
@@ -2065,9 +2048,7 @@ p {
 }
 
 
-/* =========================================================
-   OFFER CARDS - HORIZONTAL DESIGN
-   ========================================================= */
+
 
 .offer-card {
     position: relative;
@@ -2103,9 +2084,7 @@ p {
 }
 
 
-/* =========================================================
-   BADGES
-   ========================================================= */
+
 
 .offer-badge {
     position: absolute;
@@ -2459,12 +2438,9 @@ p {
 .tastes-container {
   max-width: var(--container-width);
   margin: 0 auto;
-  /* Αλλάζουμε το padding για να δώσουμε "ανάσα" και χώρο στα πλάγια */
   padding: 60px 20px; 
   display: grid;
-  /* Ορίζουμε 3 σταθερές στήλες για μεγάλες οθόνες, αλλά responsive */
   grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-  /* Ελέγχεις την απόσταση μεταξύ των καρτών (οριζόντια και κάθετα) */
   gap: 40px; 
   justify-content: center;
 }
@@ -2498,7 +2474,6 @@ p {
   height: 220px;
   overflow: hidden;
 }
-
 
 
 .taste-card:hover .taste-img-wrapper img {
