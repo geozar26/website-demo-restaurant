@@ -2016,9 +2016,6 @@ p {
 }
 
 
-
-
-
 .offers-header-content h1 {
     font-size: 2.5rem;
     font-weight: 700;
@@ -2246,34 +2243,6 @@ p {
 
     .offer-card:nth-child(3) {
         grid-column: auto;
-    }
-
-}
-
-
-/* =========================================================
-   MOBILE
-   ========================================================= */
-
-@media (max-width: 520px) {
-
-    .offers-container {
-        width: calc(100% - 32px);
-        padding: 30px 0;
-        gap: 22px;
-    }
-
-    .offer-card {
-        grid-template-columns: 1fr;
-    }
-
-    .offer-image {
-        height: 190px;
-        min-height: 190px;
-    }
-
-    .offer-content {
-        padding: 19px;
     }
 
 }
@@ -3416,22 +3385,6 @@ p {
   }
 
  
-  
-  
-    .offers-header-content h1 {
-        font-size: 2rem;
-    }
-    
-    .offers-container {
-        grid-template-columns: 1fr;
-        padding: 20px 15px;
-    }
-    
-    .offer-image {
-        height: 180px;
-    }
-
-
 
 @media (max-width: 850px) {
 
