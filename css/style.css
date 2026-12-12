@@ -2081,27 +2081,7 @@ p {
 
 
 
-.offer-badge {
-    position: absolute;
-    top: 13px;
-    left: 13px;
-    z-index: 2;
 
-    padding: 7px 12px;
-
-    background: var(--color-primary);
-    color: var(--color-white);
-
-    font-size: 0.76rem;
-    font-weight: 700;
-
-    border-radius: 30px;
-    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
-}
-
-.offer-badge.badge-accent {
-    background: var(--color-dark);
-}
 
 
 /* =========================================================
@@ -2161,7 +2141,6 @@ p {
     display: flex;
     align-items: center;
     gap: 11px;
-
     margin-top: auto;
     margin-bottom: 13px;
 }
