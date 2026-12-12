@@ -2020,14 +2020,7 @@ p {
   height: var(--hero-size);
 }
 
-.offers-header {
-    
-    color: var(--color-white);
-    padding: 60px 20px;
-    text-align: center;
-    position: relative;
-    overflow: hidden;
-}
+
 
 .offers-header::after {
     content: '';
